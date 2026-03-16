@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thesis Registry</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <h1>Upload your thesis</h1>
+
+    <label for="nameInput">Thesis Name</label>
+    <input type="text" id="nameInput">
+    <br><br>
+    <label for="codeInput">Student code</label>
+    <input type="number" id="codeInput">
+    <br><br>
+    <label for="docInput">Upload your document (.pdf)</label>
+    <input type="file" id="docInput" accept=".pdf">
+    <br><br>
+    <button id="registerBtn">Register</button>
+
+    <p id="result"></p>
+    <script src="js/thesis.controller.js"></script>
+</body>
+
+</html>
